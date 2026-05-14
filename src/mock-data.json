@@ -1,0 +1,44 @@
+{
+
+"page1":{
+    "name":"Click",
+"icon":"https://mui.com/static/images/avatar/1.jpg",
+"icon2":"https://mui.com/static/images/avatar/2.jpg",
+"modal":"Hi, My name is Thiru",
+"appbar":"Navbar",
+"drawer":"drawer",
+"box":"Box"
+},
+
+"page2":{
+    "name":"Next",
+"icon":"https://mui.com/static/images/avatar/1.jpg",
+"icon2":"https://mui.com/static/images/avatar/2.jpg",
+"modal":"Hi, How are you",
+"appbar":"2 Navbar", 
+"drawer":" drawer",
+"box":"2 Box"
+},
+
+"page3":{
+    "name":"Next",
+"icon":"https://mui.com/static/images/avatar/1.jpg",
+"icon2":"https://mui.com/static/images/avatar/2.jpg",
+"modal":"Hi, i am fine",
+"appbar":"3 Navbar", 
+"drawer":" drawer",
+"box":"3 Box"
+},
+
+"page4":{
+    "name":"Next",
+"icon":"https://mui.com/static/images/avatar/1.jpg",
+"icon2":"https://mui.com/static/images/avatar/2.jpg",
+"modal":"How about you",
+"appbar":"4 Navbar", 
+"drawer":" drawer",
+"box":"4 Box"
+}
+
+}
+
